@@ -7,6 +7,7 @@
 - `0x6...` and `0x7...` are sent by the client, the answers are `0xA...` and `0xB...` with the same last three digits: `0x7021` asks to walk, `0xB021` says where to.
 - Most `0x3...` numbers are sent by the server without being asked. `0x3012`, `0x34B6` and `0x34C5` are the client saying that it has finished loading.
 - Login order: `0x6100` version, `0x6101` server list, `0x6102` login, answer `0xA102` with the address of the agent and a one-time number, then `0x6103` on the agent.
+- `0x6103` ends with six bytes: the number of the first network card of the player, after token, account, password and locale. Tools use it as a limit per computer. It is a fence, not a wall: some computers report zeros, multi-client loaders send random bytes, and virtual cards (VMware, VirtualBox, Windows loopback) carry the same number on every computer, so a limit must skip those. The answer `0xA103` `02 05` tells the client that a limit was reached. Layout from the public [packet documentation](https://www.elitepvpers.com/forum/sro-coding-corner/3034938-release-silkroad-packet-documentation.html); our filter reads it since 0.8.1.
 - `0x7010` carries game master commands. An ordinary client has no reason to send it.
 
 Closing a number closes it for everybody: without `0x7150` no alchemy, without `0x7081` no exchange, without `0x70B1` no stalls.
