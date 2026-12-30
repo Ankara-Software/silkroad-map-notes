@@ -95,3 +95,5 @@ Closing a number closes it for everybody: without `0x7150` no alchemy, without `
 | `0xB450` | SERVER_CHAR_RENAME_RESPONSE | server | agent |
 
 From the team behind [SRO Filter](https://srofilter.com/en/).
+
+The same table in nine languages: [vSRO opcodes](https://srofilter.com/en/guides/vsro-opcodes/).
