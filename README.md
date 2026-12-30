@@ -4,6 +4,11 @@ Rules we measured while building a map editor that writes the same files as the 
 
 Maintained by the team behind [SRO Studio](https://srofilter.com/en/studio/), a free editor that runs in the browser.
 
+- [SERVER_START.md](SERVER_START.md): messages while starting a vSRO server and their fixes; where the real address leaks
+- [SILK.md](SILK.md): silk in the database, and a booking that is safe when many run at once
+- [PACKETS.md](PACKETS.md): packet numbers of gateway and agent
+- below: map files, regions, borders, spawns
+
 ## Regions and positions
 
 - Region id = `z * 256 + x`. Jangan is x 168, z 97, so its id is 25000. In the database the id is a signed 16-bit number.
