@@ -1,11 +1,12 @@
 # Silkroad Online map and server notes
 
-Rules we measured while building a map editor that writes the same files as the game. The map rules come from comparing our output with the files of a current official client (4,000 regions). The database part comes from public server files and forum threads that agree with each other. Code and game files are not included.
+Rules we measured while building a map editor that writes the same files as the game. The map rules come from comparing our output with the files of a current official client (4,000 regions). The database part comes from public server files and forum threads that agree with each other. Game files are not included.
 
 Maintained by the team behind [SRO Studio](https://srofilter.com/en/studio/), a free editor that runs in the browser.
 
 - [SERVER_START.md](SERVER_START.md): messages while starting a vSRO server and their fixes; where the real address leaks
 - [SILK.md](SILK.md): silk in the database, and a booking that is safe when many run at once
+- [events/](events/README.md): unique weekend, champion day, more monsters, as T-SQL with a script that puts everything back
 - [PACKETS.md](PACKETS.md): packet numbers of gateway and agent
 - below: map files, regions, borders, spawns
 
