@@ -22,6 +22,7 @@ In more words, in nine languages: [vSRO server will not start](https://srofilter
 1. `divisioninfo.txt` in `Media.pk2`
 2. the login answer `0xA102` (address of the agent)
 3. the patch answer `0xA100` (address of the DownloadServer), sent only to clients that are out of date, so it is easy to miss
-4. DNS records and mail headers, when the website runs on the same machine
+4. the ping answer `0xA106`: one address per server farm, given to every client at the server list, without a password
+5. DNS records and mail headers, when the website runs on the same machine
 
 Test: `netstat -nb` on the PC of a player, during a patch, at the login and in the game. More: [hide the server address](https://srofilter.com/en/guides/hide-server-ip/).
