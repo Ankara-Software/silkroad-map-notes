@@ -24,6 +24,8 @@ On the database of a real vSRO 1.188 server (SQL Server 2019, compatibility leve
 
 - A Chinese man and a European woman were created with the game's own procedure. Each got the common items and only the weapon of the own race, 100,000 gold and 5,000 skill points.
 - The second call for the same character answers -2 and gives nothing. An unknown name answers -1.
+- One account gets at most four kits (`@KitsPerAccount` at the top of the procedure), also after deleting characters. The fifth call answered -2. Without this limit somebody creates and deletes characters for the gold.
+- An error inside (we forced an overflow) answers -3 and is written into `Problems`; the character stays.
 - A code that does not exist lands in `Problems`; the other items arrive.
 - With the line in `_AddNewChar` a new character has the kit at once. After the rollback the procedure and all counts were as before.
 
