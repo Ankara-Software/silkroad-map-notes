@@ -25,4 +25,6 @@ In more words, in nine languages: [vSRO server will not start](https://srofilter
 4. the ping answer `0xA106`: one address per server farm, given to every client at the server list, without a password
 5. DNS records and mail headers, when the website runs on the same machine
 
+Points 3 and 4 can be asked without an account: [address check](https://srofilter.com/en/address-check/), free, in the browser. It says whether another address is named and never shows it.
+
 Test: `netstat -nb` on the PC of a player, during a patch, at the login and in the game. More: [hide the server address](https://srofilter.com/en/guides/hide-server-ip/).
