@@ -7,6 +7,7 @@ Maintained by the team behind [SRO Studio](https://srofilter.com/en/studio/), a 
 - [SERVER_START.md](SERVER_START.md): messages while starting a vSRO server and their fixes; where the real address leaks
 - [SILK.md](SILK.md): silk in the database, and a booking that is safe when many run at once
 - [events/](events/README.md): unique weekend, champion day, more monsters, as T-SQL with a script that puts everything back
+- [queries/](queries/README.md): ten tested SQL queries: give an item or gold, free a stuck character, reset stats, game master, block an account, copied items
 - [PACKETS.md](PACKETS.md): packet numbers of gateway and agent
 - below: map files, regions, borders, spawns
 
