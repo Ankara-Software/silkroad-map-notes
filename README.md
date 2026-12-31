@@ -8,6 +8,7 @@ Maintained by the team behind [SRO Studio](https://srofilter.com/en/studio/), a 
 - [SILK.md](SILK.md): silk in the database, and a booking that is safe when many run at once
 - [events/](events/README.md): unique weekend, champion day, more monsters, as T-SQL with a script that puts everything back
 - [queries/](queries/README.md): ten tested SQL queries: give an item or gold, free a stuck character, reset stats, game master, block an account, copied items
+- [starter-kit/](starter-kit/README.md): items, gold and skill points for new characters, by race and gender, with one line in `_AddNewChar`
 - [PACKETS.md](PACKETS.md): packet numbers of gateway and agent
 - below: map files, regions, borders, spawns
 
