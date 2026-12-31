@@ -15,6 +15,8 @@ Met on 26 December 2026 while starting a 2019 server package from zero on Window
 
 The GameServer needed 85 seconds to load. Read the window of each program first; it says more than the log files.
 
+The whole setup in the right order: [setting up a vSRO server](https://srofilter.com/en/guides/vsro-server-setup/).
+
 In more words, in nine languages: [vSRO server will not start](https://srofilter.com/en/guides/vsro-server-errors/).
 
 ## After it runs: where the real address leaks

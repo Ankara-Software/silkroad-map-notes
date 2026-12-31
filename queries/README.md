@@ -25,6 +25,6 @@ Every query ran on the databases of a real vSRO 1.188 server (SQL Server 2019, c
 
 **Not checked:** the result in a running game. Other packages can have other names and columns; then a query stops with an error. Make a backup first.
 
-For silk see [SILK.md](../SILK.md).
+With a copy button, in nine languages: [vSRO SQL queries](https://srofilter.com/en/guides/vsro-sql-queries/). For silk see [SILK.md](../SILK.md).
 
 Queries: public domain (CC0).

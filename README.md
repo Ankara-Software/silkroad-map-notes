@@ -9,6 +9,7 @@ Maintained by the team behind [SRO Studio](https://srofilter.com/en/studio/), a 
 - [events/](events/README.md): unique weekend, champion day, more monsters, as T-SQL with a script that puts everything back
 - [queries/](queries/README.md): ten tested SQL queries: give an item or gold, free a stuck character, reset stats, game master, block an account, copied items
 - [starter-kit/](starter-kit/README.md): items, gold and skill points for new characters, by race and gender, with one line in `_AddNewChar`
+- Tools in the browser, nothing is uploaded: [DDJ to PNG and back](https://srofilter.com/en/ddj-converter/), [PK2 editor](https://srofilter.com/en/pk2-viewer/). As a command: [silkroad-ddj](https://github.com/Ankara-Software/silkroad-ddj)
 - [PACKETS.md](PACKETS.md): packet numbers of gateway and agent
 - below: map files, regions, borders, spawns
 
